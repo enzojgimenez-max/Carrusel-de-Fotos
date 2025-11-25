@@ -1,0 +1,43 @@
+body {
+    font-family: 'Comic Sans MS', cursive;
+    background-color: #fdcf02;
+    text-align: center;
+    padding: 30px;
+}
+
+#botonvolver {
+    padding: 15px 25px;
+    font-size: 18px;
+    background-color: #e00f0f;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#botonaleatorio {
+        padding: 15px 25px;
+    font-size: 18px;
+    background-color: #045c0b;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+
+}
+
+#botonpasar {
+        padding: 15px 25px;
+    font-size: 18px;
+    background-color: #0f7be0;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+    
+#imagen {
+    width: 600px;
+    margin: 20px;
+
+}
